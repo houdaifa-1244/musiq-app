@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="images/icon/icon.png">
+    <title>Music Streaming App</title>
+
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <!-- SIDEBAR -->
+             <button class="menu-toggle" id="menuToggle">☰</button>
+            <div class="sidebar">
+                <div class="sidebar-header">
+                    <div class="sidebar-title">🎵 Artists</div>
+                    <input type="text" class="search-box" id="searchInput" placeholder="Search songs or artists...">
+                </div>
+                <div class="artists-list" id="artistsList"></div>
+            </div>
+
+            <!-- PLAYER AREA -->
+            <div class="player-area">
+                <img id="albumCover" class="album-cover" src="/placeholder.svg?height=280&width=280" alt="Album Cover">
+                <div class="song-info">
+                    <div class="current-song-title" id="songTitle">Select a song to play</div>
+                    <div class="current-artist" id="artistName">Artist Name</div>
+                    <div class="current-album" id="albumName"></div>
+                </div>
+
+                <div class="player-controls">
+                    <button class="control-btn" id="prevBtn" title="Previous">⏮</button>
+                    <button class="control-btn play-btn" id="playBtn" title="Play">▶</button>
+                    <button class="control-btn" id="nextBtn" title="Next">⏭</button>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="time-display">
+                        <span id="currentTime">0:00</span>
+                        <span id="totalDuration">0:00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HIDDEN AUDIO ELEMENT -->
+    <audio id="audioPlayer"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
